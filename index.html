@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c32">
+  <meta name="description" content="Arian Ayan Enterprise — নির্মাণসামগ্রী ও স্যানিটারি পণ্য">
+  <title>Arian Ayan Enterprise</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brandmark">AA</div>
+    <div><h1>ARIAN AYAN</h1><p>ENTERPRISE</p></div>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="eyebrow">আপনার বিশ্বস্ত ব্যবসায়িক সঙ্গী</span>
+      <h2>নির্মাণসামগ্রী ও স্যানিটারি পণ্য</h2>
+      <p>পণ্য নির্বাচন করুন, অর্ডার পাঠান সরাসরি WhatsApp-এ।</p>
+      <a class="primary" href="#products">পণ্য দেখুন</a>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><span class="eyebrow">OUR PRODUCTS</span><h2 id="products">পণ্যের বিভাগ</h2></div></div>
+      <div class="categories">
+        <button class="cat active" data-category="সব">সব পণ্য</button>
+        <button class="cat" data-category="স্যানিটারি">স্যানিটারি</button>
+        <button class="cat" data-category="নির্মাণসামগ্রী">নির্মাণসামগ্রী</button>
+        <button class="cat" data-category="রং ও টাইলস">রং ও টাইলস</button>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+      <p class="note">পণ্যের দাম ও ছবি পরে দোকান থেকে যোগ/পরিবর্তন করা যাবে। আপাতত নমুনা পণ্য দেখানো হয়েছে।</p>
+    </section>
+
+    <section class="orderbox">
+      <h2>অর্ডার করতে চান?</h2>
+      <p>পণ্য বেছে “WhatsApp-এ অর্ডার” চাপুন। আপনার অর্ডার নির্ধারিত নম্বরে যাবে।</p>
+      <a class="primary" href="https://wa.me/8801765339933" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a>
+    </section>
+  </main>
+  <footer>
+    <strong>Arian Ayan Enterprise</strong>
+    <p>ফরিদপুর নতুন বাজার, সদর, যশোর</p>
+    <p>অর্ডার: 01765339933</p>
+    <small>© <span id="year"></span> Arian Ayan Enterprise</small>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+    }
+  </script>
+</body>
+</html>
